@@ -5,7 +5,7 @@ import { CheckCircle2, Circle, Briefcase, Target, Calendar, ChevronRight } from 
 const workPlans = [
   {
     id: 1,
-    title: "Q2 核心项目重构",
+    title: "Q2 核心项目重构1",
     category: "重点项目",
     progress: 75,
     description: "完成前端架构迁移至 React 18，优化首屏加载速度，统一组件库规范。",
